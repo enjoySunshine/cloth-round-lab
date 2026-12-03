@@ -1,0 +1,14 @@
+{
+  "name": "cloth-round-lab",
+  "version": "1.0.0",
+  "description": "Round the corners of a lamp cloth",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@turf/helpers": "7.5.1",
+    "@turf/meta": "7.5.1"
+  }
+}
